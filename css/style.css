@@ -1107,6 +1107,7 @@ button { font-family: inherit; cursor: pointer; }
   gap: 24px;
 }
 .education-grid .education-card { max-width: none; }
+.education-grid .education-card--wide { grid-column: 1 / -1; }
 .education-card p + p { margin-top: 8px; }
 
 /* ==========================================================================

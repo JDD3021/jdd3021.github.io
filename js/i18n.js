@@ -34,8 +34,8 @@ window.I18N = {
     fr: "Une ingénieure logicielle qui approfondit la data & l'IA."
   },
   "about.p1": {
-    en: "Third-year software engineering student with a mathematics background, specializing in AI, data analysis, and full-stack development. Across internships and projects I've worked the whole pipeline - cleaning and analyzing data, building APIs, integrating ML models, and designing web and mobile interfaces.",
-    fr: "Étudiante en troisième année de génie logiciel, formation initiale en mathématiques, spécialisée en IA, analyse de données et développement full-stack. Au fil de mes stages et projets, j'ai couvert toute la chaîne : nettoyage et analyse de données, développement d'API, intégration de modèles de ML, conception d'interfaces web et mobile."
+    en: "Software engineering graduate (IPNET Institute of Technology, 2026) with a mathematics background, specializing in AI, data analysis, and full-stack development. Across internships and projects I've worked the whole pipeline - cleaning and analyzing data, building APIs, integrating ML models, and designing web and mobile interfaces.",
+    fr: "Diplômée en génie logiciel (IPNET Institute of Technology, 2026), formation initiale en mathématiques, spécialisée en IA, analyse de données et développement full-stack. Au fil de mes stages et projets, j'ai couvert toute la chaîne : nettoyage et analyse de données, développement d'API, intégration de modèles de ML, conception d'interfaces web et mobile."
   },
   "about.p2": {
     en: "I care about digital security, gender, and responsible technology in Africa, and I'm just as comfortable on the communication side - student leadership, tech popularization, data storytelling. Based in Lomé, Togo, and open to opportunities to work on problems that matter, locally or internationally.",
@@ -95,6 +95,26 @@ window.I18N = {
     en: "Wrote the technical documentation with Swagger.",
     fr: "Rédaction de la documentation technique avec Swagger."
   },
+
+  "exp.ta.date": { en: "Alongside studies", fr: "En parallèle des études" },
+  "exp.ta.role": { en: "Lab Teaching Assistant", fr: "Assistante de travaux pratiques" },
+  "exp.ta.place": { en: "Lomé, Togo", fr: "Lomé, Togo" },
+  "exp.ta.body": {
+    en: "30 hours assisting lecturers in practical sessions for first- and second-year Licence students.",
+    fr: "30 heures d'assistance aux enseignants lors des travaux pratiques des étudiants de 1re et 2e année de Licence."
+  },
+  "exp.ta.p1": {
+    en: "Supported lab sessions in algorithms, database management and programming for Software Engineering, AI, Web & Mobile Development and Cybersecurity students.",
+    fr: "Encadrement de TP d'algorithmique, de gestion de bases de données et de programmation pour les étudiants en Génie Logiciel, IA, Développement web & mobile et Cybersécurité."
+  },
+  "exp.ta.p2": {
+    en: "Helped grade exams, lab work and assignments.",
+    fr: "Participation à la correction des examens, TP et devoirs."
+  },
+  "exp.ta.t1": { en: "Algorithms", fr: "Algorithmique" },
+  "exp.ta.t2": { en: "Databases", fr: "Bases de données" },
+  "exp.ta.t3": { en: "Programming", fr: "Programmation" },
+  "exp.ta.t4": { en: "Teaching", fr: "Enseignement" },
 
   "vol.heading": {
     en: "Volunteering in the communities I care about.",
@@ -254,6 +274,7 @@ window.I18N = {
   "skills.data.pm": { en: "Project Management Fundamentals", fr: "Notions de gestion de projet" },
   "skills.other": { en: "Other Domains", fr: "Autres domaines" },
   "skills.other.sec": { en: "Cybersecurity & Data Protection", fr: "Cybersécurité & protection des données" },
+  "skills.other.ism": { en: "Incident Management (ISO/IEC 27035)", fr: "Gestion des incidents (ISO/IEC 27035)" },
   "skills.other.digital": { en: "Digital Transformation", fr: "Transformation digitale" },
   "skills.other.sysarch": { en: "Systems Architecture", fr: "Architecture des systèmes" },
   "skills.other.dist": { en: "Distributed Systems", fr: "Systèmes distribués" },
@@ -299,13 +320,22 @@ window.I18N = {
     fr: "Licence Professionnelle en Génie Logiciel"
   },
   "education.years": {
-    en: "2023 - 2026 · Third year, expected graduation in 2026",
-    fr: "2023 - 2026 · Troisième année, diplôme prévu en 2026"
+    en: "2023 - 2026 · Graduated in 2026",
+    fr: "2023 - 2026 · Diplômée en 2026"
   },
   "education.bac": { en: "Baccalauréat, Series D", fr: "Baccalauréat, Série D" },
   "education.bac.detail": {
     en: "2022 - 2023 · With highest honors (Très Bien)",
     fr: "2022 - 2023 · Mention Très Bien"
+  },
+  "cert.title": {
+    en: "PECB Certified ISO/IEC 27035 Provisional Incident Manager",
+    fr: "PECB Certified ISO/IEC 27035 Provisional Incident Manager"
+  },
+  "cert.date": { en: "October 2026", fr: "Octobre 2026" },
+  "cert.detail": {
+    en: "Information security incident management certification. Passed the PECB ISO/IEC 27035 Lead Incident Manager exam in April 2026.",
+    fr: "Certification en gestion des incidents de sécurité de l'information. Examen PECB ISO/IEC 27035 Lead Incident Manager réussi en avril 2026."
   },
   "lang.title": { en: "Spoken Languages", fr: "Langues parlées" },
   "lang.fr": { en: "French - fluent", fr: "Français - courant" },
