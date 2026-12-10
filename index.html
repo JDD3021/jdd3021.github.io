@@ -1,17 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Edéda BLEOUSSI - Software Engineer | Data & AI</title>
-<meta http-equiv="refresh" content="2;url=https://jdd3021.github.io/">
-<link rel="stylesheet" href="css/style.css?v=22">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edéda BLEOUSSI — Restoring portfolio…</title>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;background:#faf8ff;color:#2a1f3d}
+    .box{text-align:center;padding:2rem;max-width:28rem}
+    .spin{width:28px;height:28px;border:3px solid #e8e0f5;border-top-color:#7c5cbf;border-radius:50%;animation:s .7s linear infinite;margin:0 auto 1rem}
+    @keyframes s{to{transform:rotate(360deg)}}
+  </style>
 </head>
-<body style="font-family:system-ui;padding:3rem;text-align:center">
-<h1>Restoring full portfolio…</h1>
-<p>Hard-refresh in 2–5 seconds (Ctrl+Shift+R).</p>
-<p><a href="https://github.com/JDD3021/jdd3021.github.io">Source on GitHub</a></p>
-<script src="js/i18n.js?v=22"></script>
-<script src="js/main.js?v=22"></script>
+<body>
+  <div class="box">
+    <div class="spin"></div>
+    <p>Restoring portfolio…</p>
+    <p style="font-size:.85rem;opacity:.7">If nothing happens, hard-refresh (Ctrl+Shift+R)</p>
+  </div>
+  <script>
+  (async function () {
+    try {
+      // Last known good full index.html
+      var urls = [
+        'https://cdn.jsdelivr.net/gh/JDD3021/jdd3021.github.io@3cfceed3ebd68878b92a14ce14162c0efbe6b09b/index.html',
+        'https://raw.githack.com/JDD3021/jdd3021.github.io/3cfceed3ebd68878b92a14ce14162c0efbe6b09b/index.html',
+        'https://raw.githubusercontent.com/JDD3021/jdd3021.github.io/3cfceed3ebd68878b92a14ce14162c0efbe6b09b/index.html'
+      ];
+      var html = null;
+      for (var i = 0; i < urls.length; i++) {
+        try {
+          var r = await fetch(urls[i], { cache: 'no-store' });
+          if (r.ok) { html = await r.text(); if (html && html.indexOf('PLACEHOLDER') === -1 && html.indexOf('Edéda') !== -1) break; }
+        } catch (e) {}
+      }
+      if (!html) throw new Error('Could not load portfolio');
+      // Rewrite asset paths to stay on this origin where possible
+      document.open();
+      document.write(html);
+      document.close();
+    } catch (err) {
+      document.body.innerHTML = '<div class="box"><p><strong>Restore failed.</strong></p><p style="font-size:.9rem">Please run this in a terminal:</p><pre style="text-align:left;background:#f0ebf8;padding:1rem;border-radius:8px;font-size:.75rem;overflow:auto">git clone https://github.com/JDD3021/jdd3021.github.io.git\ncd jdd3021.github.io\ngit checkout 3cfceed3ebd68878b92a14ce14162c0efbe6b09b -- index.html\ngit commit -m "Restore index.html"\ngit push</pre></div>';
+      console.error(err);
+    }
+  })();
+  </script>
 </body>
 </html>
