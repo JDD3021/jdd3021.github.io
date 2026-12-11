@@ -18,8 +18,8 @@ window.I18N = {
     fr: "Ingénieure Logicielle · Data & IA · Numérique responsable"
   },
   "hero.statement": {
-    en: "Building end-to-end software, data pipelines, and AI systems — from problem to product.",
-    fr: "Je conçois des logiciels, pipelines de données et systèmes d'IA de bout en bout — du problème au produit."
+    en: "I build APIs, data tools and AI features that solve real problems - from first sketch to deployed product.",
+    fr: "Je conçois des API, des outils data et des fonctionnalités d'IA qui répondent à de vrais problèmes - de la première idée au produit déployé."
   },
   "hero.location": { en: "Lomé, Togo", fr: "Lomé, Togo" },
   "hero.education": {
@@ -30,16 +30,16 @@ window.I18N = {
   "hero.cta.contact": { en: "Contact Me", fr: "Me contacter" },
 
   "about.heading": {
-    en: "Software engineer focused on data, AI, and production-ready systems.",
-    fr: "Ingénieure logicielle spécialisée en data, IA et systèmes prêts pour la production."
+    en: "Software engineer working where backend, data and AI meet.",
+    fr: "Ingénieure logicielle, là où se rencontrent backend, data et IA."
   },
   "about.p1": {
     en: "Software engineering graduate (IPNET Institute of Technology, 2026) with a mathematics background. I specialize in AI, data analysis, and full-stack development. Through internships and projects I have worked across the full pipeline: cleaning and analyzing data, designing APIs, integrating ML models, and shipping web and mobile interfaces.",
     fr: "Diplômée en génie logiciel (IPNET Institute of Technology, 2026), formation initiale en mathématiques. Je me spécialise en IA, analyse de données et développement full-stack. À travers mes stages et projets, j'ai couvert toute la chaîne : nettoyage et analyse de données, conception d'API, intégration de modèles de ML, et livraison d'interfaces web et mobile."
   },
   "about.p2": {
-    en: "I care deeply about digital security, gender equity, and responsible technology in Africa. I am equally comfortable on the communication side: student leadership, tech popularization, and data storytelling. Based in Lomé, Togo, and open to internships, junior roles, and collaborations that create real impact — locally or internationally.",
-    fr: "Je m'intéresse particulièrement à la sécurité numérique, à l'équité de genre et aux technologies responsables en Afrique. Je suis tout aussi à l'aise côté communication : leadership étudiant, vulgarisation technologique et data storytelling. Basée à Lomé, au Togo, ouverte aux stages, postes juniors et collaborations à impact réel — au Togo comme à l'international."
+    en: "I care deeply about digital security, gender equity, and responsible technology in Africa. I am equally comfortable on the communication side: student leadership, tech popularization, and data storytelling. Based in Lomé, Togo, and open to junior roles, research internships, master's programs and hackathon teams in AI and data, in Togo or abroad.",
+    fr: "Je m'intéresse particulièrement à la sécurité numérique, à l'équité de genre et aux technologies responsables en Afrique. Je suis tout aussi à l'aise côté communication : leadership étudiant, vulgarisation technologique et data storytelling. Basée à Lomé, au Togo, ouverte aux postes juniors, stages de recherche, masters et équipes de hackathon en IA et data, au Togo comme à l'international."
   },
 
   "exp.heading": { en: "Professional experience.", fr: "Expérience professionnelle." },
@@ -117,8 +117,8 @@ window.I18N = {
   "exp.ta.t4": { en: "Teaching", fr: "Enseignement" },
 
   "vol.heading": {
-    en: "Volunteering in the communities I care about.",
-    fr: "Un engagement bénévole au sein des communautés qui me tiennent à cœur."
+    en: "Leadership & community.",
+    fr: "Leadership et engagement."
   },
   "vol.outreach.date": { en: "Student Engagement", fr: "Engagement étudiant" },
   "vol.outreach.role": { en: "Competitions, Debates & Outreach", fr: "Compétitions, débats et vulgarisation" },
@@ -152,8 +152,8 @@ window.I18N = {
   },
 
   "projects.heading": {
-    en: "Selected projects — from idea to working software.",
-    fr: "Projets sélectionnés — de l'idée au logiciel fonctionnel."
+    en: "Selected projects - from idea to working software.",
+    fr: "Projets sélectionnés - de l'idée au logiciel fonctionnel."
   },
 
   "proj.link.live": { en: "View project", fr: "Voir le projet" },
@@ -187,16 +187,16 @@ window.I18N = {
 
   "proj.ivan.badge": { en: "2nd Prize - JPOPE 2024", fr: "2e Prix - JPOPE 2024" },
   "proj.ivan.desc": {
-    en: "Multi-platform AI chatbot built with React, FastAPI and CamemBERT (NLP), deployed with Docker and Render.",
-    fr: "Chatbot IA multiplateforme développé avec React, FastAPI et CamemBERT (NLP), déployé via Docker et Render."
+    en: "Multi-platform AI chatbot that understands natural-language questions in French, built around a CamemBERT NLP model.",
+    fr: "Chatbot IA multiplateforme qui comprend des questions en langage naturel en français, construit autour d'un modèle NLP CamemBERT."
   },
   "proj.ivan.p1": {
-    en: "Built the full stack with React (frontend), FastAPI (backend) and CamemBERT for NLP.",
-    fr: "Stack complète : React (frontend), FastAPI (backend) et CamemBERT pour le NLP."
+    en: "Built the full stack: CamemBERT model served through a FastAPI back end, with a React front end.",
+    fr: "Stack complète : modèle CamemBERT servi par un back end FastAPI, avec un front end React."
   },
   "proj.ivan.p2": {
-    en: "Deployed with Docker and Render.",
-    fr: "Déploiement via Docker et Render."
+    en: "Containerized with Docker and deployed on Render.",
+    fr: "Conteneurisé avec Docker et déployé sur Render."
   },
   "proj.ivan.p3": {
     en: "Presented at IPNET's Open Days and awarded 2nd prize for most innovative project.",
@@ -247,8 +247,8 @@ window.I18N = {
   "writing.tag.violence": { en: "Online violence", fr: "Violences numériques" },
 
   "skills.heading": {
-    en: "Technical skills — core focus on software engineering, data & AI.",
-    fr: "Compétences techniques — focus sur le génie logiciel, la data et l'IA."
+    en: "Technical skills - core focus on software engineering, data & AI.",
+    fr: "Compétences techniques - focus sur le génie logiciel, la data et l'IA."
   },
   "skills.intro": {
     en: "Core strengths: software engineering, data analysis and AI. Supported by solid experience with web, mobile and game-development tooling.",
@@ -307,14 +307,14 @@ window.I18N = {
     en: "Third prize with Vortex Aura, an all-girls team, for DEDIE, an app to report and manage aviation security incidents, built during a national hackathon organized by Togo's Civil Aviation Authority (ANAC).",
     fr: "3e prix avec Vortex Aura, une équipe entièrement féminine, pour DEDIE, une application de signalement et de gestion des incidents de sécurité aéronautique, développée lors d'un hackathon national organisé par l'Agence Nationale de l'Aviation Civile du Togo (ANAC)."
   },
-  "awards.genie.title": { en: "1st Prize - Génie Tech 2025", fr: "1er Prix - Génie Tech 2025" },
-  "awards.genie.meta": { en: "IPNET Institute of Technology · Inter-school science & tech contest", fr: "IPNET Institute of Technology · Concours inter-écoles science & tech" },
-  "awards.genie.desc": {
+  "awards.genietech.title": { en: "1st Prize - Génie Tech 2025", fr: "1er Prix - Génie Tech 2025" },
+  "awards.genietech.meta": { en: "IPNET Institute of Technology · Inter-school science & tech contest", fr: "IPNET Institute of Technology · Concours inter-écoles science & tech" },
+  "awards.genietech.desc": {
     en: "First prize with the IPNET Institute of Technology team at the Génie Tech 2025 final against ESAG-NDE, organized by IDS Technologie for its 30th anniversary.",
     fr: "1er prix avec l'équipe de l'IPNET Institute of Technology à la finale de Génie Tech 2025 face à ESAG-NDE, organisée par IDS Technologie pour ses 30 ans."
   },
 
-  "education.heading": { en: "Foundations.", fr: "Parcours académique." },
+  "education.heading": { en: "Education & certifications.", fr: "Formation et certifications." },
   "education.degree": {
     en: "Licence Professionnelle in Software Engineering",
     fr: "Licence Professionnelle en Génie Logiciel"
@@ -339,7 +339,7 @@ window.I18N = {
   },
   "lang.title": { en: "Spoken Languages", fr: "Langues parlées" },
   "lang.fr": { en: "French - fluent", fr: "Français - courant" },
-  "lang.en": { en: "English — intermediate (actively improving)", fr: "Anglais — intermédiaire (en amélioration active)" },
+  "lang.en": { en: "English - intermediate (actively improving)", fr: "Anglais - intermédiaire (en amélioration active)" },
   "lang.mina": { en: "Mina - fluent", fr: "Mina - courant" },
   "interests.title": { en: "Interests", fr: "Centres d'intérêt" },
   "interests.music": { en: "Music (bass guitar)", fr: "Musique (guitare basse)" },
@@ -354,6 +354,51 @@ window.I18N = {
   "contact.body": {
     en: "Open to internships, junior roles, and collaborations in software engineering, data analysis, and AI. Feel free to reach out.",
     fr: "Ouverte aux stages, postes juniors et collaborations en génie logiciel, analyse de données et IA. N'hésitez pas à me contacter."
+  },
+
+  "exp.nufia.date": { en: "Dec 2026 - Present", fr: "Déc. 2026 - Aujourd'hui" },
+  "exp.nufia.role": { en: "Head of Operations", fr: "Responsable des opérations" },
+  "exp.nufia.place": { en: "Lomé, Togo", fr: "Lomé, Togo" },
+  "exp.nufia.body": {
+    en: "Operations at a Togolese EdTech startup building an AI-powered learning platform and a digital-skills community. Nufia was one of nine EdTech startups selected for Agence Togo Digital's 2026 incubation program.",
+    fr: "Opérations d'une startup EdTech togolaise qui développe une plateforme d'apprentissage par IA et une communauté de montée en compétences numériques. Nufia fait partie des neuf startups EdTech retenues en 2026 par l'Agence Togo Digital pour son programme d'incubation."
+  },
+
+  "vol.tdev.date": { en: "Nov 2026", fr: "Nov. 2026" },
+  "vol.tdev.role": { en: "Prompt Battle Organizer & Host (volunteer)", fr: "Organisatrice et animatrice de la Prompt Battle (bénévole)" },
+  "vol.tdev.place": { en: "Lomé, Togo", fr: "Lomé, Togo" },
+  "vol.tdev.body": {
+    en: "Designed and ran a live generative-AI contest end to end, from the challenge brief to the prize hand-over.",
+    fr: "Conception et animation de bout en bout d'un concours d'IA générative en direct, du sujet du défi jusqu'à la remise des prix."
+  },
+  "vol.tdev.p1": {
+    en: "Four teams of two had three prompts each to build a video game with Claude in front of the audience, with a twist announced halfway through.",
+    fr: "Quatre équipes de deux disposaient de trois prompts chacune pour créer un jeu vidéo avec Claude devant le public, avec un rebondissement annoncé à mi-parcours."
+  },
+  "vol.tdev.p2": {
+    en: "Ran live audience voting (219 votes) and followed up prize delivery to the winners with the sponsor.",
+    fr: "Vote du public en direct (219 votes) et suivi de la remise des récompenses aux lauréats avec le sponsor."
+  },
+
+  "proj.sankofa.badge": { en: "NASA Space Apps 2026 - Global Nominee", fr: "NASA Space Apps 2026 - Global Nominee" },
+  "proj.sankofa.desc": {
+    en: "Browser-based 3D game in which up to four students design, launch and fly a lunar science mission, seeing the cost of every engineering trade-off before they choose.",
+    fr: "Jeu 3D dans le navigateur où jusqu'à quatre élèves conçoivent, lancent et pilotent une mission scientifique lunaire, en voyant le coût de chaque compromis d'ingénierie avant de choisir."
+  },
+  "proj.sankofa.p1": {
+    en: "Real physics in a simplified model: Tsiolkovsky rocket equation, Hohmann transfer to the Moon, power and data budgets per orbit.",
+    fr: "Physique réelle dans un modèle simplifié : équation de Tsiolkovski, transfert de Hohmann vers la Lune, budgets d'énergie et de données par orbite."
+  },
+  "proj.sankofa.p2": {
+    en: "Led the five-person team MEGED as team lead and lead developer: built the Three.js game, integrated the team's work, ran the GitHub repo and the art direction. 2nd prize in Lomé, then a Global Nominee among 2,128 projects worldwide.",
+    fr: "Cheffe d'équipe et développeuse principale de MEGED (5 membres) : développement du jeu en Three.js, intégration du travail de l'équipe, gestion du dépôt GitHub et direction artistique. 2e prix à Lomé, puis Global Nominee parmi 2 128 projets dans le monde."
+  },
+
+  "awards.sankofa.title": { en: "Global Nominee - NASA Space Apps 2026", fr: "Global Nominee - NASA Space Apps 2026" },
+  "awards.sankofa.meta": { en: "SANKOFA-1 · Team MEGED", fr: "SANKOFA-1 · Équipe MEGED" },
+  "awards.sankofa.desc": {
+    en: "2nd prize at the Lomé local event (14-15 Nov 2026), then selected for NASA's global judging among 2,128 projects worldwide.",
+    fr: "2e prix de l'édition locale de Lomé (14-15 nov. 2026), puis retenu pour l'évaluation mondiale de la NASA parmi 2 128 projets."
   },
 
   "footer.built": { en: "Built and deployed with GitHub Pages.", fr: "Conçu et déployé avec GitHub Pages." }
