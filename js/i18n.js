@@ -18,8 +18,8 @@ window.I18N = {
     fr: "Ingénieure Logicielle · Data & IA · Numérique responsable"
   },
   "hero.statement": {
-    en: "Software, data, and AI - built end-to-end, from problem to product.",
-    fr: "Logiciel, data et IA - pensés de bout en bout, du problème au produit."
+    en: "Building end-to-end software, data pipelines, and AI systems — from problem to product.",
+    fr: "Je conçois des logiciels, pipelines de données et systèmes d'IA de bout en bout — du problème au produit."
   },
   "hero.location": { en: "Lomé, Togo", fr: "Lomé, Togo" },
   "hero.education": {
@@ -30,19 +30,19 @@ window.I18N = {
   "hero.cta.contact": { en: "Contact Me", fr: "Me contacter" },
 
   "about.heading": {
-    en: "A software engineer moving deeper into data & AI.",
-    fr: "Une ingénieure logicielle qui approfondit la data & l'IA."
+    en: "Software engineer focused on data, AI, and production-ready systems.",
+    fr: "Ingénieure logicielle spécialisée en data, IA et systèmes prêts pour la production."
   },
   "about.p1": {
-    en: "Third-year software engineering student with a mathematics background, specializing in AI, data analysis, and full-stack development. Across internships and projects I've worked the whole pipeline - cleaning and analyzing data, building APIs, integrating ML models, and designing web and mobile interfaces.",
-    fr: "Étudiante en troisième année de génie logiciel, formation initiale en mathématiques, spécialisée en IA, analyse de données et développement full-stack. Au fil de mes stages et projets, j'ai couvert toute la chaîne : nettoyage et analyse de données, développement d'API, intégration de modèles de ML, conception d'interfaces web et mobile."
+    en: "Software engineering graduate (IPNET Institute of Technology, 2026) with a mathematics background. I specialize in AI, data analysis, and full-stack development. Through internships and projects I have worked across the full pipeline: cleaning and analyzing data, designing APIs, integrating ML models, and shipping web and mobile interfaces.",
+    fr: "Diplômée en génie logiciel (IPNET Institute of Technology, 2026), formation initiale en mathématiques. Je me spécialise en IA, analyse de données et développement full-stack. À travers mes stages et projets, j'ai couvert toute la chaîne : nettoyage et analyse de données, conception d'API, intégration de modèles de ML, et livraison d'interfaces web et mobile."
   },
   "about.p2": {
-    en: "I care about digital security, gender, and responsible technology in Africa, and I'm just as comfortable on the communication side - student leadership, tech popularization, data storytelling. Based in Lomé, Togo, and open to opportunities to work on problems that matter, locally or internationally.",
-    fr: "Je m'intéresse à la sécurité numérique, au genre et aux technologies responsables en Afrique, et je suis tout aussi à l'aise côté communication : leadership étudiant, vulgarisation technologique, data storytelling. Basée à Lomé, au Togo, ouverte aux opportunités qui comptent, au Togo comme à l'international."
+    en: "I care deeply about digital security, gender equity, and responsible technology in Africa. I am equally comfortable on the communication side: student leadership, tech popularization, and data storytelling. Based in Lomé, Togo, and open to internships, junior roles, and collaborations that create real impact — locally or internationally.",
+    fr: "Je m'intéresse particulièrement à la sécurité numérique, à l'équité de genre et aux technologies responsables en Afrique. Je suis tout aussi à l'aise côté communication : leadership étudiant, vulgarisation technologique et data storytelling. Basée à Lomé, au Togo, ouverte aux stages, postes juniors et collaborations à impact réel — au Togo comme à l'international."
   },
 
-  "exp.heading": { en: "Where I've applied what I know.", fr: "Là où j'ai mis mes compétences en pratique." },
+  "exp.heading": { en: "Professional experience.", fr: "Expérience professionnelle." },
 
   "exp.mixx.date": { en: "2026 - Present", fr: "2026 - Aujourd'hui" },
   "exp.mixx.role": { en: "Data Analysis Intern", fr: "Stagiaire en Analyse de Données" },
@@ -52,24 +52,24 @@ window.I18N = {
     fr: "Analyse et rapprochement de données financières sur les comptes partenaires d'un opérateur de paiement mobile."
   },
   "exp.mixx.p1": {
-    en: "Cleaned and validated 1,000+ row financial files: duplicates removed, dates fixed, gaps brought back to zero.",
-    fr: "Nettoyage et fiabilisation de fichiers financiers de plus de 1 000 lignes : doublons retirés, dates corrigées, écarts ramenés à zéro."
+    en: "Cleaned and validated financial datasets of 1,000+ rows (duplicates removed, date formats standardized, missing values handled).",
+    fr: "Nettoyage et fiabilisation de jeux de données financières de plus de 1 000 lignes (doublons retirés, formats de dates standardisés, valeurs manquantes traitées)."
   },
   "exp.mixx.p2": {
-    en: "Ran periodic three-source reconciliations and automated recurring PostgreSQL queries with Python.",
-    fr: "Rapprochements périodiques sur trois sources et automatisation de requêtes PostgreSQL récurrentes avec Python."
+    en: "Performed periodic three-source reconciliations and automated recurring PostgreSQL queries with Python to reduce manual work.",
+    fr: "Rapprochements périodiques sur trois sources et automatisation de requêtes PostgreSQL récurrentes avec Python pour réduire le travail manuel."
   },
 
   "exp.thesymo.date": { en: "Aug - Oct 2025", fr: "Août - Oct. 2025" },
   "exp.thesymo.role": { en: "Software Development Intern", fr: "Stagiaire en Développement Logiciel" },
   "exp.thesymo.place": { en: "Lomé, Togo", fr: "Lomé, Togo" },
   "exp.thesymo.body": {
-    en: "Backend and AI work on a content analysis and recommendation product.",
-    fr: "Travail backend et IA sur un produit d'analyse et de recommandation de contenus."
+    en: "Backend and AI development on a content analysis and recommendation product.",
+    fr: "Développement backend et IA sur un produit d'analyse et de recommandation de contenus."
   },
   "exp.thesymo.p1": {
-    en: "Designed a content analysis and recommendation API with FastAPI.",
-    fr: "Conception d'une API d'analyse et de recommandation de contenus avec FastAPI."
+    en: "Designed and implemented a content analysis and recommendation API with FastAPI.",
+    fr: "Conception et implémentation d'une API d'analyse et de recommandation de contenus avec FastAPI."
   },
   "exp.thesymo.p2": {
     en: "Integrated an intelligent chatbot using LangChain and Ollama.",
@@ -88,13 +88,33 @@ window.I18N = {
     fr: "Développement d'API REST en Node.js, intégrées à une base PostgreSQL."
   },
   "exp.thot.p2": {
-    en: "Improved code performance by 30% through refactoring and unit tests.",
-    fr: "Amélioration des performances du code de 30 % via refactoring et tests unitaires."
+    en: "Improved code performance by ~30% through targeted refactoring and unit tests.",
+    fr: "Amélioration des performances du code d'environ 30 % via refactoring ciblé et tests unitaires."
   },
   "exp.thot.p3": {
-    en: "Wrote the technical documentation with Swagger.",
-    fr: "Rédaction de la documentation technique avec Swagger."
+    en: "Wrote and maintained API technical documentation with Swagger/OpenAPI.",
+    fr: "Rédaction et maintenance de la documentation technique des API avec Swagger/OpenAPI."
   },
+
+  "exp.ta.date": { en: "Alongside studies", fr: "En parallèle des études" },
+  "exp.ta.role": { en: "Lab Teaching Assistant", fr: "Assistante de travaux pratiques" },
+  "exp.ta.place": { en: "Lomé, Togo", fr: "Lomé, Togo" },
+  "exp.ta.body": {
+    en: "30 hours assisting lecturers in practical sessions for first- and second-year Licence students.",
+    fr: "30 heures d'assistance aux enseignants lors des travaux pratiques des étudiants de 1re et 2e année de Licence."
+  },
+  "exp.ta.p1": {
+    en: "Supported lab sessions in algorithms, database management and programming for Software Engineering, AI, Web & Mobile Development and Cybersecurity students.",
+    fr: "Encadrement de TP d'algorithmique, de gestion de bases de données et de programmation pour les étudiants en Génie Logiciel, IA, Développement web & mobile et Cybersécurité."
+  },
+  "exp.ta.p2": {
+    en: "Helped grade exams, lab work and assignments.",
+    fr: "Participation à la correction des examens, TP et devoirs."
+  },
+  "exp.ta.t1": { en: "Algorithms", fr: "Algorithmique" },
+  "exp.ta.t2": { en: "Databases", fr: "Bases de données" },
+  "exp.ta.t3": { en: "Programming", fr: "Programmation" },
+  "exp.ta.t4": { en: "Teaching", fr: "Enseignement" },
 
   "vol.heading": {
     en: "Volunteering in the communities I care about.",
@@ -132,8 +152,8 @@ window.I18N = {
   },
 
   "projects.heading": {
-    en: "Ideas taken through to working software.",
-    fr: "Des idées menées jusqu'à des solutions fonctionnelles."
+    en: "Selected projects — from idea to working software.",
+    fr: "Projets sélectionnés — de l'idée au logiciel fonctionnel."
   },
 
   "proj.link.live": { en: "View project", fr: "Voir le projet" },
@@ -143,8 +163,8 @@ window.I18N = {
     fr: "Prototype d'aide au dépistage des sons cardiaques par IA, qui classe les sons en « Normal » ou « Anormal ». Un outil d'aide à la décision, et non un dispositif de diagnostic."
   },
   "proj.cardiobeat.p1": {
-    en: "Model results: 87.7% accuracy and 89.2% sensitivity.",
-    fr: "Résultats du modèle : 87,7 % d'accuracy et 89,2 % de sensibilité."
+    en: "Achieved 87.7% accuracy and 89.2% sensitivity on the classification task.",
+    fr: "87,7 % d'accuracy et 89,2 % de sensibilité sur la tâche de classification."
   },
   "proj.cardiobeat.p2": {
     en: "Delivered a demo mobile app, a FastAPI service and a UML analysis document.",
@@ -171,8 +191,8 @@ window.I18N = {
     fr: "Chatbot IA multiplateforme développé avec React, FastAPI et CamemBERT (NLP), déployé via Docker et Render."
   },
   "proj.ivan.p1": {
-    en: "Developed with React, FastAPI and CamemBERT for natural language processing.",
-    fr: "Développement avec React, FastAPI et CamemBERT pour le traitement du langage naturel."
+    en: "Built the full stack with React (frontend), FastAPI (backend) and CamemBERT for NLP.",
+    fr: "Stack complète : React (frontend), FastAPI (backend) et CamemBERT pour le NLP."
   },
   "proj.ivan.p2": {
     en: "Deployed with Docker and Render.",
@@ -189,8 +209,8 @@ window.I18N = {
     fr: "Application web de gestion et de suivi automatisé des stocks pharmaceutiques, réalisée dans le cadre d'un projet professionnel étudiant."
   },
   "proj.pharmapp.p1": {
-    en: "Built with Django and PostgreSQL.",
-    fr: "Développée avec Django et PostgreSQL."
+    en: "Full-stack web app built with Django and PostgreSQL.",
+    fr: "Application web full-stack développée avec Django et PostgreSQL."
   },
   "proj.pharmapp.p2": {
     en: "Sales and customer management alongside stock tracking.",
@@ -227,12 +247,12 @@ window.I18N = {
   "writing.tag.violence": { en: "Online violence", fr: "Violences numériques" },
 
   "skills.heading": {
-    en: "A broad technical base, sharpening toward Data & AI.",
-    fr: "Une base technique large, qui s'affine vers la Data & l'IA."
+    en: "Technical skills — core focus on software engineering, data & AI.",
+    fr: "Compétences techniques — focus sur le génie logiciel, la data et l'IA."
   },
   "skills.intro": {
-    en: "Core: software engineering, data and AI. Backed by web, mobile and game-dev tooling picked up along the way.",
-    fr: "Cœur de compétences : génie logiciel, data et IA. Complété par des outils web, mobile et game-dev acquis en chemin."
+    en: "Core strengths: software engineering, data analysis and AI. Supported by solid experience with web, mobile and game-development tooling.",
+    fr: "Points forts : génie logiciel, analyse de données et IA. Complétés par une expérience solide en web, mobile et outils de game-dev."
   },
   "skills.dev": { en: "Software Development", fr: "Développement logiciel" },
   "skills.dev.oop": { en: "Object-Oriented Programming (OOP)", fr: "Programmation orientée objet (POO)" },
@@ -254,6 +274,7 @@ window.I18N = {
   "skills.data.pm": { en: "Project Management Fundamentals", fr: "Notions de gestion de projet" },
   "skills.other": { en: "Other Domains", fr: "Autres domaines" },
   "skills.other.sec": { en: "Cybersecurity & Data Protection", fr: "Cybersécurité & protection des données" },
+  "skills.other.ism": { en: "Incident Management (ISO/IEC 27035)", fr: "Gestion des incidents (ISO/IEC 27035)" },
   "skills.other.digital": { en: "Digital Transformation", fr: "Transformation digitale" },
   "skills.other.sysarch": { en: "Systems Architecture", fr: "Architecture des systèmes" },
   "skills.other.dist": { en: "Distributed Systems", fr: "Systèmes distribués" },
@@ -286,11 +307,11 @@ window.I18N = {
     en: "Third prize with Vortex Aura, an all-girls team, for DEDIE, an app to report and manage aviation security incidents, built during a national hackathon organized by Togo's Civil Aviation Authority (ANAC).",
     fr: "3e prix avec Vortex Aura, une équipe entièrement féminine, pour DEDIE, une application de signalement et de gestion des incidents de sécurité aéronautique, développée lors d'un hackathon national organisé par l'Agence Nationale de l'Aviation Civile du Togo (ANAC)."
   },
-  "awards.genietech.title": { en: "1st Prize - Génie Tech 2025", fr: "1er Prix - Génie Tech 2025" },
-  "awards.genietech.meta": { en: "IPNET Institute of Technology · Inter-school science & tech contest", fr: "IPNET Institute of Technology · Concours scientifique et technologique inter-écoles" },
-  "awards.genietech.desc": {
+  "awards.genie.title": { en: "1st Prize - Génie Tech 2025", fr: "1er Prix - Génie Tech 2025" },
+  "awards.genie.meta": { en: "IPNET Institute of Technology · Inter-school science & tech contest", fr: "IPNET Institute of Technology · Concours inter-écoles science & tech" },
+  "awards.genie.desc": {
     en: "First prize with the IPNET Institute of Technology team at the Génie Tech 2025 final against ESAG-NDE, organized by IDS Technologie for its 30th anniversary.",
-    fr: "1er prix avec l'équipe d'IPNET Institute of Technology à la finale de Génie Tech 2025 face à ESAG-NDE, organisée par IDS Technologie pour ses 30 ans."
+    fr: "1er prix avec l'équipe de l'IPNET Institute of Technology à la finale de Génie Tech 2025 face à ESAG-NDE, organisée par IDS Technologie pour ses 30 ans."
   },
 
   "education.heading": { en: "Foundations.", fr: "Parcours académique." },
@@ -299,17 +320,26 @@ window.I18N = {
     fr: "Licence Professionnelle en Génie Logiciel"
   },
   "education.years": {
-    en: "2023 - 2026 · Third year, expected graduation in 2026",
-    fr: "2023 - 2026 · Troisième année, diplôme prévu en 2026"
+    en: "2023 - 2026 · Graduated in 2026",
+    fr: "2023 - 2026 · Diplômée en 2026"
   },
   "education.bac": { en: "Baccalauréat, Series D", fr: "Baccalauréat, Série D" },
   "education.bac.detail": {
     en: "2022 - 2023 · With highest honors (Très Bien)",
     fr: "2022 - 2023 · Mention Très Bien"
   },
+  "cert.title": {
+    en: "PECB Certified ISO/IEC 27035 Provisional Incident Manager",
+    fr: "PECB Certified ISO/IEC 27035 Provisional Incident Manager"
+  },
+  "cert.date": { en: "October 2026", fr: "Octobre 2026" },
+  "cert.detail": {
+    en: "Information security incident management certification. Passed the PECB ISO/IEC 27035 Lead Incident Manager exam in April 2026.",
+    fr: "Certification en gestion des incidents de sécurité de l'information. Examen PECB ISO/IEC 27035 Lead Incident Manager réussi en avril 2026."
+  },
   "lang.title": { en: "Spoken Languages", fr: "Langues parlées" },
   "lang.fr": { en: "French - fluent", fr: "Français - courant" },
-  "lang.en": { en: "English - intermediate, improving", fr: "Anglais - niveau intermédiaire, en amélioration" },
+  "lang.en": { en: "English — intermediate (actively improving)", fr: "Anglais — intermédiaire (en amélioration active)" },
   "lang.mina": { en: "Mina - fluent", fr: "Mina - courant" },
   "interests.title": { en: "Interests", fr: "Centres d'intérêt" },
   "interests.music": { en: "Music (bass guitar)", fr: "Musique (guitare basse)" },
@@ -320,10 +350,10 @@ window.I18N = {
     fr: "Projet de soutenance : CardioBeat, un prototype d'aide au dépistage des sons cardiaques assisté par IA (mémoire et soutenance)."
   },
 
-  "contact.heading": { en: "Let's build something.", fr: "Construisons quelque chose." },
+  "contact.heading": { en: "Let's build something that matters.", fr: "Construisons quelque chose qui compte." },
   "contact.body": {
-    en: "I'm open to internships, junior roles, and collaborations in software engineering, data, and AI. Feel free to reach out.",
-    fr: "Je suis ouverte aux stages, aux postes juniors et aux collaborations en génie logiciel, data et IA. N'hésitez pas à me contacter."
+    en: "Open to internships, junior roles, and collaborations in software engineering, data analysis, and AI. Feel free to reach out.",
+    fr: "Ouverte aux stages, postes juniors et collaborations en génie logiciel, analyse de données et IA. N'hésitez pas à me contacter."
   },
 
   "footer.built": { en: "Built and deployed with GitHub Pages.", fr: "Conçu et déployé avec GitHub Pages." }
