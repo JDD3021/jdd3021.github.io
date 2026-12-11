@@ -390,8 +390,8 @@ window.I18N = {
     fr: "Physique réelle dans un modèle simplifié : équation de Tsiolkovski, transfert de Hohmann vers la Lune, budgets d'énergie et de données par orbite."
   },
   "proj.sankofa.p2": {
-    en: "Built by team MEGED during the hackathon: 2nd prize at the Lomé local event, then selected as a Global Nominee among 2,128 projects worldwide.",
-    fr: "Réalisé par l'équipe MEGED pendant le hackathon : 2e prix de l'édition locale de Lomé, puis sélectionné comme Global Nominee parmi 2 128 projets dans le monde."
+    en: "Led the five-person team MEGED as team lead and lead developer: built the Three.js game, integrated the team's work, ran the GitHub repo and the art direction. 2nd prize in Lomé, then a Global Nominee among 2,128 projects worldwide.",
+    fr: "Cheffe d'équipe et développeuse principale de MEGED (5 membres) : développement du jeu en Three.js, intégration du travail de l'équipe, gestion du dépôt GitHub et direction artistique. 2e prix à Lomé, puis Global Nominee parmi 2 128 projets dans le monde."
   },
 
   "awards.sankofa.title": { en: "Global Nominee - NASA Space Apps 2026", fr: "Global Nominee - NASA Space Apps 2026" },
