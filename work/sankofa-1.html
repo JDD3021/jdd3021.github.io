@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SANKOFA-1 - Case study | Edéda Bleoussi</title>
+  <meta name="description" content="A 3D browser game in which students design, launch and fly a lunar science mission, and see the cost of every engineering trade-off before they choose.">
+  <meta name="author" content="Edéda Bleoussi">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFFFFF" id="meta-theme-color">
+  <script>
+    (function () {
+      var theme = "light";
+      try {
+        if (localStorage.getItem("site-theme") === "dark") theme = "dark";
+      } catch (e) { }
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.getElementById("meta-theme-color");
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#100B16" : "#FFFFFF");
+    })();
+  </script>
+  <link rel="canonical" href="https://jdd3021.github.io/work/sankofa-1.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="SANKOFA-1 - Case study | Edéda Bleoussi">
+  <meta property="og:description" content="A 3D browser game in which students design, launch and fly a lunar science mission, and see the cost of every engineering trade-off before they choose.">
+  <meta property="og:url" content="https://jdd3021.github.io/work/sankofa-1.html">
+  <meta property="og:image" content="https://jdd3021.github.io/assets/img/projects/sankofa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=23">
+</head>
+
+<body class="case-page">
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="../index.html" class="logo" aria-label="Edéda Bleoussi - home">EDÉDA<span>BLEOUSSI</span></a>
+      <div class="header-actions">
+        <a href="../index.html#awards" class="case-back" data-i18n="case.back">All hackathons</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5" /><line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" /><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" /><line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" /><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" /></svg>
+        </button>
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language">FR</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero">
+      <div class="container">
+        <p class="case-crumb reveal"><a href="../index.html#awards" data-i18n="case.crumb">Hackathons &amp; awards</a></p>
+        <p class="eyebrow reveal" data-i18n="case.sankofa-1.eyebrow">NASA Space Apps Challenge 2026 · 2nd prize Lomé · Global Nominee</p>
+        <h1 class="case-title reveal">SANKOFA-1</h1>
+        <p class="case-lede reveal" data-i18n="case.sankofa-1.lede">A 3D browser game in which students design, launch and fly a lunar science mission, and see the cost of every engineering trade-off before they choose.</p>
+        <div class="hero-cta case-cta reveal">
+          <a href="https://celadon-bonbon-d7d0a1.netlify.app/" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="case.sankofa-1.cta1">Play the game</a>
+          <a href="https://drive.google.com/drive/folders/1_DX-bUCOdt1On6AlMqdiTCQw6UmcZI2A?usp=drive_link" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="case.sankofa-1.cta2">Watch the demo</a>
+        </div>
+        <dl class="case-facts reveal">
+          <div class="case-fact">
+            <dt data-i18n="case.sankofa-1.fact1.label">Result</dt>
+            <dd data-i18n="case.sankofa-1.fact1.value">2nd prize in Lomé, then Global Nominee among 2,128 projects</dd>
+          </div>
+          <div class="case-fact">
+            <dt data-i18n="case.sankofa-1.fact2.label">My role</dt>
+            <dd data-i18n="case.sankofa-1.fact2.value">Team lead and lead developer</dd>
+          </div>
+          <div class="case-fact">
+            <dt data-i18n="case.sankofa-1.fact3.label">Team</dt>
+            <dd data-i18n="case.sankofa-1.fact3.value">MEGED, 5 people</dd>
+          </div>
+          <div class="case-fact">
+            <dt data-i18n="case.sankofa-1.fact4.label">Event</dt>
+            <dd data-i18n="case.sankofa-1.fact4.value">Lomé local event, 14-15 Nov 2026</dd>
+          </div>
+        </dl>
+        <figure class="case-cover reveal">
+          <div class="card-media" data-photo-fallback>
+            <img src="../assets/img/projects/sankofa.jpg" alt="SANKOFA-1 lunar mission game">
+            <div class="card-media-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2v9.4l4.3-4.3a1 1 0 0 1 1.4 0L15 16l2.3-2.3a1 1 0 0 1 1.4 0L20 15V7H5zm3 1a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" fill="currentColor" /></svg></div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <div class="container case-body">
+      <section class="case-block reveal" id="challenge">
+        <p class="section-label">01 - <span data-i18n="case.sankofa-1.challenge.label">The challenge</span></p>
+        <h2 class="case-heading" data-i18n="case.sankofa-1.challenge.heading">Make engineering trade-offs stop being abstract.</h2>
+        <p class="case-text" data-i18n="case.sankofa-1.challenge.p1">NASA's Space Mission Design Game challenge asked for a game in which players feel why a space mission is hard to design. Students rarely get to make these decisions themselves: one more instrument sounds harmless until it costs mass, propellant, power, data and money.</p>
+        <p class="case-text" data-i18n="case.sankofa-1.challenge.p2">We aimed it at a real classroom: one screen, no account, no internet needed, and up to four students who each hold an engineering role and have to negotiate.</p>
+      </section>
+      <section class="case-block reveal" id="built">
+        <p class="section-label">02 - <span data-i18n="case.sankofa-1.built.label">What we built</span></p>
+        <h2 class="case-heading" data-i18n="case.sankofa-1.built.heading">A complete lunar mission in six phases.</h2>
+        <p class="case-text" data-i18n="case.sankofa-1.built.p1">Each phase follows the same loop: inform, decide with the cost shown before the click, simulate, then explain.</p>
+        <ul class="point-list case-list">
+          <li data-i18n="case.sankofa-1.built.li1">Design: pick an objective with three numbered requirements, then build the spacecraft from instruments, power, antenna, memory, engine, propellant, orbit and launcher. A light turns red when the mass exceeds what the launcher can carry.</li>
+          <li data-i18n="case.sankofa-1.built.li2">Launch, translunar injection and a trajectory correction where correcting late costs more.</li>
+          <li data-i18n="case.sankofa-1.built.li3">Orbit insertion behind the Moon, during a radio blackout.</li>
+          <li data-i18n="case.sankofa-1.built.li4">Operations: share power and antenna time between measuring and sending data home. Only data received on Earth counts.</li>
+          <li data-i18n="case.sankofa-1.built.li5">Unexpected events, such as an underperforming engine or a solar flare, force real trade-offs.</li>
+          <li data-i18n="case.sankofa-1.built.li6">A mission report shows which requirements were met, a score in four parts and the impact of each key decision in points. A failed mission is never a dead end: players keep their design and fly again, the meaning of the Akan word sankofa.</li>
+        </ul>
+      </section>
+      <section class="case-block reveal" id="how">
+        <p class="section-label">03 - <span data-i18n="case.sankofa-1.how.label">How it works</span></p>
+        <h2 class="case-heading" data-i18n="case.sankofa-1.how.heading">Real equations, a readable 3D scene.</h2>
+        <ul class="point-list case-list">
+          <li data-i18n="case.sankofa-1.how.li1">Physics in a simplified but honest model: the Tsiolkovsky rocket equation for delta-v, a Hohmann transfer from low Earth orbit to the Moon, and power and data budgets per orbit.</li>
+          <li data-i18n="case.sankofa-1.how.li2">A Three.js scene of the Earth, the Moon, the spacecraft and its trajectories. Calculations use real values; some sizes and distances are exaggerated on screen so everything stays readable.</li>
+          <li data-i18n="case.sankofa-1.how.li3">Team mode with four roles (Mission and Budget, Science, Spacecraft, Communications and Data); in solo mode one player holds all four.</li>
+          <li data-i18n="case.sankofa-1.how.li4">Score: objectives met 40%, science value of data received 30%, resource management 20%, collaboration 10%.</li>
+          <li data-i18n="case.sankofa-1.how.li5">Two guides, Aminata the chief engineer and AKILI the flight director, explain each choice and each failure with the numbers of the current game. Their lines are written in advance: no AI model runs during play.</li>
+          <li data-i18n="case.sankofa-1.how.li6">Every tunable value lives in JSON, a fixed random seed keeps the jury demo reproducible, and the built game runs fully offline.</li>
+        </ul>
+        <ul class="tag-list"><li>TypeScript</li><li>Three.js</li><li>Vite</li><li>Python</li><li>Netlify</li></ul>
+      </section>
+      <section class="case-block reveal" id="role">
+        <p class="section-label">04 - <span data-i18n="case.sankofa-1.role.label">My role</span></p>
+        <h2 class="case-heading" data-i18n="case.sankofa-1.role.heading">Team lead and lead developer.</h2>
+        <ul class="point-list case-list">
+          <li data-i18n="case.sankofa-1.role.li1">Set the goal (first place), made the final calls and coordinated the five members.</li>
+          <li data-i18n="case.sankofa-1.role.li2">Built the 3D scene and assembled the game: phase flow, wiring physics, events and interface together.</li>
+          <li data-i18n="case.sankofa-1.role.li3">Worked with the challenge's official data as the team's data analyst.</li>
+          <li data-i18n="case.sankofa-1.role.li4">Led the art direction and the Afrofuturist tone of the game.</li>
+          <li data-i18n="case.sankofa-1.role.li5">Kept the GitHub repository: branches, reviews and merges.</li>
+          <li data-i18n="case.sankofa-1.role.li6">Was the team's contact with the Lomé organizers and submitted the project.</li>
+        </ul>
+      </section>
+      <section class="case-block reveal" id="team">
+        <p class="section-label">05 - <span data-i18n="case.sankofa-1.team.label">The team</span></p>
+        <h2 class="case-heading" data-i18n="case.sankofa-1.team.heading">Team MEGED.</h2>
+        <ul class="case-team">
+            <li class="case-member is-me">
+              <span class="case-member-name">Edéda</span>
+              <span class="case-member-role" data-i18n="case.sankofa-1.team.r1">Team lead · 3D scene and game assembly · art direction</span>
+            </li>
+            <li class="case-member">
+              <span class="case-member-name">Jules</span>
+              <span class="case-member-role" data-i18n="case.sankofa-1.team.r2">Physics engine</span>
+            </li>
+            <li class="case-member">
+              <span class="case-member-name">Delson</span>
+              <span class="case-member-role" data-i18n="case.sankofa-1.team.r3">Unexpected-events engine</span>
+            </li>
+            <li class="case-member">
+              <span class="case-member-name">Moustapha</span>
+              <span class="case-member-role" data-i18n="case.sankofa-1.team.r4">Interface and screens</span>
+            </li>
+            <li class="case-member">
+              <span class="case-member-name">Irma</span>
+              <span class="case-member-role" data-i18n="case.sankofa-1.team.r5">Story and dialogue</span>
+            </li>
+          </ul>
+      </section>
+      <section class="case-block reveal" id="result">
+        <p class="section-label">06 - <span data-i18n="case.sankofa-1.result.label">Result</span></p>
+        <h2 class="case-heading" data-i18n="case.sankofa-1.result.heading">2nd in Lomé, then on to NASA's global judging.</h2>
+        <p class="case-text" data-i18n="case.sankofa-1.result.p1">SANKOFA-1 won 2nd prize at the Lomé local event on 14-15 November 2026, then was named a Global Nominee: one of the projects selected for NASA's global judging among 2,128 projects submitted worldwide.</p>
+      </section>
+      <section class="case-block" id="screens">
+        <p class="section-label reveal">07 - <span data-i18n="case.sankofa-1.gallery.label">Screens</span></p>
+        <h2 class="case-heading reveal" data-i18n="case.sankofa-1.gallery.heading">Inside the game.</h2>
+        <div class="case-gallery">
+          <figure class="case-shot reveal">
+            <div class="card-media" data-photo-fallback>
+              <img src="../assets/img/case/sankofa-event.jpg" alt="Unexpected event during the flight to the Moon" loading="lazy">
+              <div class="card-media-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2v9.4l4.3-4.3a1 1 0 0 1 1.4 0L15 16l2.3-2.3a1 1 0 0 1 1.4 0L20 15V7H5zm3 1a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" fill="currentColor" /></svg></div>
+            </div>
+            <figcaption data-i18n="case.sankofa-1.gal1">An unexpected event: the solar panel only half deployed. Both options show their cost before the click.</figcaption>
+          </figure>
+          <figure class="case-shot reveal">
+            <div class="card-media" data-photo-fallback>
+              <img src="../assets/img/case/sankofa-flight.jpg" alt="Flight phase with Aminata, the chief engineer" loading="lazy">
+              <div class="card-media-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2v9.4l4.3-4.3a1 1 0 0 1 1.4 0L15 16l2.3-2.3a1 1 0 0 1 1.4 0L20 15V7H5zm3 1a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" fill="currentColor" /></svg></div>
+            </div>
+            <figcaption data-i18n="case.sankofa-1.gal2">Flight phase: Aminata, the chief engineer, comments while the engine underperforms.</figcaption>
+          </figure>
+          <figure class="case-shot reveal">
+            <div class="card-media" data-photo-fallback>
+              <img src="../assets/img/case/sankofa-report.jpg" alt="Mission report with requirements and decision impacts" loading="lazy">
+              <div class="card-media-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2v9.4l4.3-4.3a1 1 0 0 1 1.4 0L15 16l2.3-2.3a1 1 0 0 1 1.4 0L20 15V7H5zm3 1a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" fill="currentColor" /></svg></div>
+            </div>
+            <figcaption data-i18n="case.sankofa-1.gal3">The mission report: requirements met or missed, and the impact of each decision in points.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <nav class="case-next reveal" aria-label="Next case study">
+        <span class="case-next-label" data-i18n="case.next">Next case study</span>
+        <a href="dedie.html" class="case-next-link">DEDIE</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Edéda Bleoussi. <span data-i18n="footer.built">Built and deployed with GitHub Pages.</span></p>
+    </div>
+  </footer>
+
+  <script src="../js/i18n.js?v=23"></script>
+  <script src="../js/i18n-cases.js?v=1"></script>
+  <script src="../js/main.js?v=10"></script>
+</body>
+
+</html>
