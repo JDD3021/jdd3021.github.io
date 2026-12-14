@@ -380,6 +380,7 @@ window.I18N = {
     fr: "Vote du public en direct (219 votes) et suivi de la remise des récompenses aux lauréats avec le sponsor."
   },
 
+  "proj.link.case": { en: "Read the case study", fr: "Lire l'étude de cas" },
   "proj.sankofa.badge": { en: "NASA Space Apps 2026 - Global Nominee", fr: "NASA Space Apps 2026 - Global Nominee" },
   "proj.sankofa.desc": {
     en: "Browser-based 3D game in which up to four students design, launch and fly a lunar science mission, seeing the cost of every engineering trade-off before they choose.",
