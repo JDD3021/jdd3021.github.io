@@ -1428,6 +1428,8 @@ body.lightbox-open { overflow: hidden; }
   box-shadow: var(--img-shadow);
 }
 .case-cover .card-media { aspect-ratio: 16 / 8; }
+.case-cover-contain .card-media { background: #fff; }
+.case-cover-contain .card-media img { object-fit: contain; }
 
 .case-body { max-width: 860px; padding-bottom: 96px; }
 .case-block { padding: 56px 0 8px; }
