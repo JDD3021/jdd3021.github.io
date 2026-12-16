@@ -13,10 +13,20 @@ index.html          page content
 css/style.css        styles (includes the print/PDF stylesheet)
 js/main.js            nav, scroll reveal, EN/FR toggle logic
 js/i18n.js            EN/FR text dictionary
+js/i18n-cases.js      EN/FR text for the case-study pages
+work/                 one case-study page per hackathon project
 assets/favicon.svg    site favicon (EB monogram)
 assets/cv/            put your downloadable CV PDF here (see below)
 assets/img/           put your profile photo here (see below)
 ```
+
+## Case studies
+
+Hackathon projects each have a case-study page in `work/` (for example
+`work/sankofa-1.html`), built from the same CSS and EN/FR toggle as the home
+page. Their French and English text lives in `js/i18n-cases.js`; as on the
+home page, the English text in the HTML must match the `en` value of its key.
+Screenshots go in `assets/img/case/`.
 
 ## Adding your CV PDF
 
