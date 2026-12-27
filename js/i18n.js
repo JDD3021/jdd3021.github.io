@@ -157,6 +157,21 @@ window.I18N = {
   },
 
   "proj.link.live": { en: "View project", fr: "Voir le projet" },
+  "proj.triage.title": { en: "Health Triage Assistant", fr: "Assistant de triage santé" },
+  "proj.triage.badge": { en: "2026 - Open source", fr: "2026 - Open source" },
+  "proj.triage.desc": {
+    en: "Health triage assistant for Lomé: patients describe their symptoms in French by WhatsApp, SMS or voice, and are directed to the right level of care. A prototype, not a medical device.",
+    fr: "Assistant de triage santé pour Lomé : le patient décrit ses symptômes en français par WhatsApp, SMS ou à la voix, et il est orienté vers le bon niveau de soins. Un prototype, pas un dispositif médical."
+  },
+  "proj.triage.p1": {
+    en: "The local AI model listens, fixed Python rules decide: danger signs trigger an immediate alert, even if the model is slow or down.",
+    fr: "Le modèle d'IA local écoute, des règles Python fixes décident : un signe de danger déclenche une alerte immédiate, même si le modèle est lent ou en panne."
+  },
+  "proj.triage.p2": {
+    en: "Care-team dashboard with emergencies first, plus automated tests and a published evaluation that includes the cases it missed.",
+    fr: "Tableau de bord des soignants avec les urgences en tête, tests automatisés et évaluation publiée, y compris les cas ratés."
+  },
+
   "proj.cardiobeat.badge": { en: "Final-year project", fr: "Projet de soutenance" },
   "proj.cardiobeat.desc": {
     en: "AI-assisted cardiac sound screening prototype that classifies heart sounds as Normal or Abnormal. A decision-support tool, not a diagnostic device.",
